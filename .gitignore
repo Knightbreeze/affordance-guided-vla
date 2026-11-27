@@ -1,0 +1,35 @@
+# data, checkpoints and run outputs are not versioned
+data/
+ckpt/
+checkpoints/
+outputs/
+runs/
+wandb/
+affordvla/assets/        # openpi normalization statistics
+*.pt
+*.pth
+*.safetensors
+*.npz
+*.npy
+# environments and caches
+.venv/
+.venv-*/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.DS_Store
+# secrets
+.env
+# kept locally, not part of this release
+robotwin_eval/
+agd20k_eval/
+data_convert/
+# SAM3 training / benchmark code not used by the frozen teacher
+affordvla/src/sam3/sam3/eval/
+affordvla/src/sam3/sam3/agent/
+affordvla/src/sam3/scripts/
+affordvla/src/sam3/README_TRAIN.md
+affordvla/src/sam3/sam3/train/*
+!affordvla/src/sam3/sam3/train/__init__.py
+!affordvla/src/sam3/sam3/train/masks_ops.py
+!affordvla/src/sam3/sam3/train/matcher.py

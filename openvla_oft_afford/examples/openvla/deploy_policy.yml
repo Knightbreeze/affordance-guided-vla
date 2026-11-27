@@ -1,0 +1,7 @@
+# Copy this file and deploy_policy.py into RoboTwin/policy/afford_openvla.
+# Set checkpoint to a complete step-NNNNNN bundle produced by this project.
+policy_name: afford_openvla
+checkpoint: /absolute/path/to/openvla-run/step-020000
+device: cuda
+load_in_4bit: true
+execute_steps: 1
